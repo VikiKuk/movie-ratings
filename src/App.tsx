@@ -1,4 +1,4 @@
-import Stars from "./components/Stars.jsx";
+import Stars from "./components/Stars";
 
 export default function App() {
   return (
@@ -7,8 +7,6 @@ export default function App() {
       <Stars count={5} />
       <Stars count={3} />
       <Stars count={0} />
-      <Stars count={8} />
-      <Stars count={"a"} />
     </div>
   );
 }
